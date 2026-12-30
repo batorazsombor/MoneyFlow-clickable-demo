@@ -1,0 +1,12 @@
+@property --ground{syntax:'<color>';inherits:true;initial-value:#fff}
+@property --tint{syntax:'<color>';inherits:true;initial-value:#dff3e8}
+@property --tint2{syntax:'<color>';inherits:true;initial-value:#b5e0c9}
+@property --accent{syntax:'<color>';inherits:true;initial-value:#14532d}
+@property --on{syntax:'<color>';inherits:true;initial-value:#fff}
+@property --ink{syntax:'<color>';inherits:true;initial-value:#0b3a22}
+@property --mute{syntax:'<color>';inherits:true;initial-value:#476a57}
+/* 60 ground, 30 tint, 10 accent. Dark swaps the roles of the same three colours. */
+.pal-forest.light{--ground:#ffffff;--tint:#dcf3e7;--tint2:#a9dcc2;--accent:#14532d;--on:#ffffff;--ink:#0c3b23;--mute:#43674f}
+.pal-forest.dark{--ground:#08271a;--tint:#11432d;--tint2:#1f6a48;--accent:#c4f3d9;--on:#08271a;--ink:#ffffff;--mute:#a5cfb9}
+.pal-royal.light{--ground:#f8f9fb;--tint:#d8e0eb;--tint2:#a9b8cc;--accent:#2347d6;--on:#ffffff;--ink:#1d2940;--mute:#4f5d74}
+.pal-royal.dark{--ground:#141c29;--tint:#243247;--tint2:#3c5170;--accent:#7c9bff;--on:#0e1626;--ink:#f8f9fb;--mute:#a9b7cb}
